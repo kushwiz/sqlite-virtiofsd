@@ -1,0 +1,22 @@
+[package]
+name = "sqlite-virtiofsd"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+sqlitefs-core.workspace = true
+sqlitefs-fuse.workspace = true
+clap.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+vhost-user-backend = "0.17"
+vhost = "0.13"
+virtio-queue = "0.14"
+vm-memory = { version = "0.16", features = ["backend-mmap", "backend-atomic", "backend-bitmap"] }
+vmm-sys-util = "0.12"
+virtio-bindings = "0.2"

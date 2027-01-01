@@ -1,0 +1,9 @@
+[package]
+name = "sqlitefs-fuse"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+sqlitefs-core.workspace = true
+tracing.workspace = true
